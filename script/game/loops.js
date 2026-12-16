@@ -61,7 +61,7 @@ let lastGemsCleared = 0
 let testMode = false
 let collapseUnderwater = false
 let noGradeUpdate = false
-let grades = [
+const grades = [
 	locale.getString("grades", "jester"),
 	locale.getString("grades", "bronzeKnight"),
 	locale.getString("grades", "silverKnight"),
@@ -70,6 +70,13 @@ let grades = [
 	locale.getString("grades", "king"),
 	locale.getString("grades", "queen"),
 ]
+const grade_jester = locale.getString("grades", "jester")
+const grade_bronzeKnight = locale.getString("grades", "bronzeKnight")
+const grade_silverKnight = locale.getString("grades", "silverKnight")
+const grade_goldKnight = locale.getString("grades", "goldKnight")
+const grade_platinumKnight = locale.getString("grades", "platinumKnight")
+const grade_king = locale.getString("grades", "king")
+const grade_queen = locale.getString("grades", "queen")
 const updateTestMode = () => {
 	if (input.getGamePress("testModeKey")) {
 		if (testMode !== false) {
@@ -603,21 +610,21 @@ export const loops = {
 			[22000*1.6, "10"],
 			[30000*1.6, "11"],
 			[40000*1.6, "12"],
-			[52000*1.6, `<bronze>${grades[1]}</bronze>`],
-			[66000*1.6, `<silver>${grades[2]}</silver>`],
-			[82000*1.6, `<gold>${grades[3]}</gold>`],
-			[100000*1.6, `<platinum>${grades[4]}</platinum>`],
-			[120000*1.6, `<emeraldcrown>${grades[5]}</emeraldcrown>`],
+			[52000*1.6, `<bronze>${grade_bronzeKnight}</bronze>`],
+			[66000*1.6, `<silver>${grade_silverKnight}</silver>`],
+			[82000*1.6, `<gold>${grade_goldKnight}</gold>`],
+			[100000*1.6, `<platinum>${grade_platinumKnight}</platinum>`],
+			[120000*1.6, `<emeraldcrown>${grade_king}</emeraldcrown>`],
 		],
 		"1",
 		[
-			`<bronze>${grades[1]}</bronze>`,
-			`<silver>${grades[2]}</silver>`,
+			`<bronze>${grade_bronzeKnight}</bronze>`,
+			`<silver>${grade_silverKnight}</silver>`,
 		],
 		[
-			`<gold>${grades[3]}</gold>`,
-			`<platinum>${grades[4]}</platinum>`,
-			`<emeraldcrown>${grades[5]}</emeraldcrown>`,
+			`<gold>${grade_goldKnight}</gold>`,
+			`<platinum>${grade_platinumKnight}</platinum>`,
+			`<emeraldcrown>${grade_king}</emeraldcrown>`,
 		]
 	  )
       collapse(arg)
@@ -835,9 +842,9 @@ export const loops = {
       }
 	  if ((game.stat.piece + game.stat.line) >= levelRequirement * levelGoal) {
 		noGradeUpdate = true
-		if (game.stat.grade === `<emeraldcrown>${grades[5]}</emeraldcrown>`) {
+		if (game.stat.grade === `<emeraldcrown>${grade_king}</emeraldcrown>`) {
 			sound.add("cheer")
-			game.stat.grade = `<diamondcrown>${grades[6]}</diamondcrown>`
+			game.stat.grade = `<diamondcrown>${grade_queen}</diamondcrown>`
 		}
 		$("#kill-message").textContent = locale.getString("ui", "excellent")
         sound.killVox()
@@ -1382,21 +1389,21 @@ export const loops = {
 			[22000*3.2, "10"],
 			[30000*3.2, "11"],
 			[40000*3.2, "12"],
-			[52000*3.2, `<bronze>${grades[1]}</bronze>`],
-			[66000*3.2, `<silver>${grades[2]}</silver>`],
-			[82000*3.2, `<gold>${grades[3]}</gold>`],
-			[100000*3.2, `<platinum>${grades[4]}</platinum>`],
-			[120000*3.2, `<emeraldcrown>${grades[5]}</emeraldcrown>`],
+			[52000*3.2, `<bronze>${grade_bronzeKnight}</bronze>`],
+			[66000*3.2, `<silver>${grade_silverKnight}</silver>`],
+			[82000*3.2, `<gold>${grade_goldKnight}</gold>`],
+			[100000*3.2, `<platinum>${grade_platinumKnight}</platinum>`],
+			[120000*3.2, `<emeraldcrown>${grade_king}</emeraldcrown>`],
 		],
 		"1",
 		[
-			`<bronze>${grades[1]}</bronze>`,
-			`<silver>${grades[2]}</silver>`,
+			`<bronze>${grade_bronzeKnight}</bronze>`,
+			`<silver>${grade_silverKnight}</silver>`,
 		],
 		[
-			`<gold>${grades[3]}</gold>`,
-			`<platinum>${grades[4]}</platinum>`,
-			`<emeraldcrown>${grades[5]}</emeraldcrown>`,
+			`<gold>${grade_goldKnight}</gold>`,
+			`<platinum>${grade_platinumKnight}</platinum>`,
+			`<emeraldcrown>${grade_king}</emeraldcrown>`,
 		]
 	  )
       collapse(arg)
@@ -1611,9 +1618,9 @@ export const loops = {
       }
 	  if ((game.stat.piece + game.stat.line) >= levelRequirement * levelGoal) {
 		noGradeUpdate = true
-		if (game.stat.grade === `<emeraldcrown>${grades[5]}</emeraldcrown>`) {
+		if (game.stat.grade === `<emeraldcrown>${grade_king}</emeraldcrown>`) {
 			sound.add("cheer")
-			game.stat.grade = `<diamondcrown>${grades[6]}</diamondcrown>`
+			game.stat.grade = `<diamondcrown>${grade_queen}</diamondcrown>`
 		}
 		$("#kill-message").textContent = locale.getString("ui", "excellent")
         sound.killVox()

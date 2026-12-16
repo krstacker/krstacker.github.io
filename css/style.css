@@ -550,7 +550,7 @@
   }
 
   to {
-    opacity: 0.25
+    opacity: 0.5
   }
 }
 
@@ -570,7 +570,7 @@
   }
 
   to {
-    opacity: 0.25
+    opacity: 0
   }
 }
 
@@ -1339,9 +1339,11 @@ body {
   animation-name: pulse-strong;
   animation-duration: .1s;
   font-weight: bold;
+  /*
   color: transparent;
   background: linear-gradient(180deg,rgba(214, 247, 222, 1) 0%, rgba(164, 247, 181, 1) 50%, rgba(132, 247, 140, 1) 100%);
   background-clip: text;
+  */
   text-shadow: none;
 }
 
@@ -1349,9 +1351,11 @@ body {
   animation-name: pulse-semi-strong;
   animation-duration: .1s;
   font-weight: bold;
+  /*
   color: transparent;
   background: linear-gradient(180deg,rgba(214, 247, 222, 1) 0%, rgba(164, 247, 181, 1) 50%, rgba(132, 247, 140, 1) 100%);
   background-clip: text;
+  */
   text-shadow: none;
 }
 
@@ -1682,6 +1686,7 @@ body {
 
 .stats div.stat-group div invisible {
   opacity: 0;
+  display: none;
 }
 
 .stats div.stat-group div bronze {
@@ -1764,6 +1769,7 @@ body {
 
 .stats div.stat-group div.big invisible {
   opacity: 0;
+  display: none;
 }
 
 .stats div.stat-group div.big bronze {
@@ -2572,6 +2578,7 @@ progress[value]::-moz-progress-bar {
 
 .end-message-container .end-message invisible {
   opacity: 0;
+  display: none;
 }
 
 .end-message-container .end-stats b {
@@ -2585,6 +2592,7 @@ progress[value]::-moz-progress-bar {
 
 .end-message-container .end-stats invisible {
   opacity: 0;
+  display: none;
 }
 
 .end-message-container .end-stats bronze {
@@ -2756,30 +2764,27 @@ progress[value]::-moz-progress-bar {
   left: -150%;
   width: 400%;
   font-weight: bold;
+  /*
   color: transparent;
   background: linear-gradient(180deg,rgba(214, 247, 222, 1) 0%, rgba(164, 247, 181, 1) 50%, rgba(132, 247, 140, 1) 100%);
   background-clip: text;
+  */
   text-shadow: none;
   filter: drop-shadow(2px 2px 2px #333);
 }
 
+.game .main-message.dissolve {
+  animation-name: dissolve;
+  animation-duration: 1s;
+  animation-iteration-count: 1;
+  animation-fill-mode: forwards;
+  animation-timing-function: ease-in;
+  color: transparent;
+  background: linear-gradient(180deg,rgba(214, 247, 222, 1) 0%, rgba(164, 247, 181, 1) 50%, rgba(132, 247, 140, 1) 100%);
+  background-clip: text;
+}
+
 .game .main-message.effectactivated {
-  text-shadow: 1px 1px 5px #000000;
-  text-transform: uppercase;
-  font-weight: 500;
-  animation-name: pulse-darkness-light;
-  animation-duration: .3s;
-  animation-iteration-count: infinite;
-  animation-direction: alternate;
-  animation-timing-function: ease-in-out;
-  display: block;
-  color: #84F78C;
-  font-size: 3em;
-  position: absolute;
-  top: 6em;
-  left: -150%;
-  width: 400%;
-  font-weight: bold;
   color: transparent;
   background: linear-gradient(180deg,rgba(253, 220, 220, 1) 0%, rgba(241, 127, 127, 1) 50%, rgba(233, 75, 75, 1) 100%);
   background-clip: text;
@@ -2825,14 +2830,6 @@ progress[value]::-moz-progress-bar {
   100% {
     opacity: 0;
   }
-}
-
-.game .main-message.dissolve {
-  animation-name: dissolve;
-  animation-duration: 1s;
-  animation-iteration-count: 1;
-  animation-fill-mode: forwards;
-  animation-timing-function: ease-in;
 }
 
 .game .timer {
@@ -2966,9 +2963,11 @@ progress[value]::-moz-progress-bar {
   animation-iteration-count: infinite;
   width: 20em;
   font-weight: bold;
+  /*
   color: transparent;
   background: linear-gradient(180deg,rgba(214, 247, 222, 1) 0%, rgba(164, 247, 181, 1) 50%, rgba(132, 247, 140, 1) 100%);
   background-clip: text;
+  */
   text-shadow: none;
   filter: drop-shadow(2px 2px 2px #333);
 }
@@ -3078,9 +3077,11 @@ progress[value]::-moz-progress-bar {
   top: 9em;
   width: 100%;
   font-weight: bold;
+  /*
   color: transparent;
   background: linear-gradient(180deg,rgba(214, 247, 222, 1) 0%, rgba(164, 247, 181, 1) 50%, rgba(132, 247, 140, 1) 100%);
   background-clip: text;
+  */
   text-shadow: none;
   filter: drop-shadow(2px 2px 2px #333);
 }
@@ -3266,9 +3267,11 @@ progress[value]::-moz-progress-bar {
   animation-duration: var(--duration);
   animation-iteration-count: var(--pulse-count);
   font-weight: bold;
+  /*
   color: transparent;
   background: linear-gradient(180deg,rgba(214, 247, 222, 1) 0%, rgba(164, 247, 181, 1) 50%, rgba(132, 247, 140, 1) 100%);
   background-clip: text;
+  */
   text-shadow: none;
 }
 
