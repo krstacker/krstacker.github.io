@@ -2275,6 +2275,9 @@ export const loops = {
           break
         }
       }
+	  if (game.stat.level >= 21) {
+		  game.piece.isCyclone = true
+	  }
 	  game.piece.ghostIsVisible = false
     },
     onInit: (game) => {
