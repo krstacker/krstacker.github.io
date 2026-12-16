@@ -75,8 +75,8 @@ export default class Next extends GameModule {
     const piece = this.queue[0]
     let shape
 	let initialOrientation
-	if (this.parent.piece.isCyclone || this.parent.currentEffect == "rotateLock") {
-		initialOrientation = this.parent.piece.cycloneOrientation
+	if (this.parent.piece.isCyclone || this.parent.currentEffect === "rotateLock") {
+		initialOrientation = this.parent.piece.cycloneOriesntation
 	} else {
 		initialOrientation = INITIAL_ORIENTATION[this.parent.rotationSystem][piece]
 	}
@@ -124,11 +124,20 @@ export default class Next extends GameModule {
         if (this.parent.piece.useSpecialI && piece === "I") {
           suffix = shape[y][x]
         }
-        if (this.parent.piece.useRetroColors) {
+        /*if (this.parent.piece.useRetroColors) {
           suffix = `-${this.parent.stat.level % 10}`
-        }
+        }*/
+		if (this.parent.currentEffect === "rotateLock") {
+			$(".main-next-canvas").classList.add("grayscale")
+		} else {
+			$(".main-next-tcanvas").classList.remove("grayscale")
+		}
 		if (this.parent.useBoneBlocks) {
-			color = "bone"
+			if (this.parent.currentEffect === "rotateLock") {
+				color = "bonew"
+			} else {
+				color = "bone"
+			}
 		}
 		if (this.parent.useEffectBlocks) {
 			if (this.parent.stack.effectBlockInterval === 1 && this.parent.pendingEffect !== "") {

@@ -137,7 +137,7 @@ export default class Piece extends GameModule {
     this.hasHardDropped = false
     this.lockDelay = 0
     this.name = name
-    if (this.isCyclone || this.parent.currentEffect == "rotateLock") {
+    if (this.isCyclone || this.parent.currentEffect === "rotateLock") {
 		this.orientation = this.cycloneOrientation
 	} else {
 		this.orientation = INITIAL_ORIENTATION[rotSys][name]

@@ -2130,6 +2130,10 @@ body {
   opacity: 0;
 }
 
+.main-next-canvas.grayscale {
+  filter: grayscale(100%);
+}
+
 .hold-canvas.disabledeffect,
 .main-next-canvas.disabledeffect,
 .sub-next-canvas.disabledeffect {
