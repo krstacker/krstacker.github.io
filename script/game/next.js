@@ -75,7 +75,7 @@ export default class Next extends GameModule {
     const piece = this.queue[0]
     let shape
 	let initialOrientation
-	if (this.parent.piece.isCyclone || this.parent.stat.effect == "rotateLock") {
+	if (this.parent.piece.isCyclone || this.parent.currentEffect == "rotateLock") {
 		initialOrientation = this.parent.piece.cycloneOrientation
 	} else {
 		initialOrientation = INITIAL_ORIENTATION[this.parent.rotationSystem][piece]
