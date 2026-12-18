@@ -130,7 +130,7 @@ export default class Next extends GameModule {
 		if (this.parent.currentEffect === "rotateLock") {
 			$(".main-next-canvas").classList.add("grayscale")
 		} else {
-			$(".main-next-tcanvas").classList.remove("grayscale")
+			$(".main-next-canvas").classList.remove("grayscale")
 		}
 		if (this.parent.useBoneBlocks) {
 			if (this.parent.currentEffect === "rotateLock") {
